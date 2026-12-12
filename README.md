@@ -96,8 +96,8 @@ Where "it's on the internal network, it's fine" goes to die.
 **🚩 ctf**
 
 - 🏆 **H7CTF 2026: finalist.** made it out of quals and into the finals. didn't win. the scoreboard and i are no longer on speaking terms.
-- CSAW CTF 2026 Quals: crypto. lattices, LLL, a knapsack that forgot to be hard
-- HTB Mini Pro Labs, HackSmarterLabs
+- HTB Mini Pro Labs and HackSmarterLabs, mostly the AD ones, because pain is a hobby
+- crypto challenges get skipped. i have made peace with this. the crypto challenges have not.
 
 </td>
 </tr>
@@ -122,7 +122,6 @@ Where "it's on the internal network, it's fine" goes to die.
 
 - **[CVE-2026-149254: DSpace path traversal to root RCE](https://dark-argus.github.io/research/cve-2026-149254/)**: how a PDF with a weird name ends in `uid=0(root)`
 - **[Puppet](https://dark-argus.github.io/writeups/puppet/)**: i moved into a stranger's C2 and took the whole domain
-- **[Secret Treaties](https://dark-argus.github.io/writeups/secret-treaties/)**: a knapsack that forgot to be hard
 - **[MartiniAD](https://dark-argus.github.io/writeups/martiniad/)**: null session to Domain Admin, shaken not stirred
 
 <details>
