@@ -13,7 +13,7 @@
 
 ### i read other people's code so their attackers don't have to
 
-<a href="https://dark-argus.github.io"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=FF5A1F&center=true&vCenter=true&width=560&lines=finding+bugs+in+software+you+probably+use;turning+%22weird+filename%22+into+uid%3D0(root);writing+it+all+down+so+you+don't+have+to+suffer;still+waiting+on+a+reply+from+September" alt="typing animation of things i do, and one thing i am waiting on" /></a>
+<a href="https://dark-argus.github.io"><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=2800&pause=900&color=FF5A1F&center=true&vCenter=true&width=560&lines=finding+bugs+in+software+you+probably+use;turning+%22weird+filename%22+into+uid%3D0(root);writing+it+all+down+so+you+don't+have+to+suffer;reading+your+code+so+you+can+sleep+at+night" alt="typing animation of things i do" /></a>
 
 [![blog](https://img.shields.io/badge/read_the_blog-dark--argus.github.io-FF5A1F?style=for-the-badge&labelColor=0d1117)](https://dark-argus.github.io)
 [![x](https://img.shields.io/badge/@0xdark__argus-0d1117?style=for-the-badge&logo=x&logoColor=white)](https://twitter.com/0xdark_argus)
